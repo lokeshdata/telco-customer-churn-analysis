@@ -13,7 +13,6 @@
 - [Dashboard and Key Visualizations](#dashboard-and-key-visualizations)
 - [Results and Conclusion](#results-and-conclusion)
 - [Future Work](#future-work)
-- [Author and Contact](#author-and-contact)
 
 
 ## Overview
@@ -114,12 +113,5 @@ These findings suggest the business could meaningfully reduce churn by:
 - Build an interactive Power BI / Tableau dashboard for business stakeholders.
 - Run a Customer Lifetime Value (CLV) analysis to prioritize retention spend.
 
-
-## Author and Contact
-
-**Lokesh Lohar**
-- Email: removed@example.com 
-- LinkedIn: www.linkedin.com/in/loharlokesh
-- GitHub: https://github.com/lokeshdata
 
 ⭐ If you found this project useful, consider giving the repository a star!
